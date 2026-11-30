@@ -15,7 +15,7 @@ toc_label: "On this page"
 [Apply now](https://forms.office.com/e/eTqHXcQ5DZ){: .btn .btn--primary target="_blank"}
 {: .notice--info}
 
-The UK SKA Regional Centre (ukSRC) science support programme is a streamlined, year-round route for the UK radio astronomy community to access ukSRC resources and national computing infrastructure for their scientific research. It provides compute, storage, training and software help for SKAO-related science, including work with SKA precursors and pathfinders.
+The UK SKA Regional Centre (ukSRC) science support programme is a streamlined, year-round route for the UK astronomy community to access ukSRC resources and national computing infrastructure for their scientific research. It provides compute, storage, training and software help for SKAO-related science, including work with SKA precursors and pathfinders.
 
 The programme is a key part of how the ukSRC consults, co-designs and co-develops a ukSRC node that is usable and widely adopted by the community. It supports evolving science and new technical innovations, preparing a ukSRC fit for the coming decades of SKA science.
 
